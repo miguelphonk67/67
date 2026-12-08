@@ -9,6 +9,7 @@ public class RopeExtra {
 
     public RopeExtra() {
         ExtraNetwork.register();
-        MinecraftForge.EVENT_BUS.register(ServerProgress.class);
+        MinecraftForge.EVENT_BUS.register(ServerLogic.class);
+        MinecraftForge.EVENT_BUS.register(ExtraCommands.class);
     }
 }

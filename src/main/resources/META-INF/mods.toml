@@ -4,9 +4,9 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "ropeextra"
-version = "1.0"
+version = "1.1"
 displayName = "RopeExtra"
-description = '''Addon de ropemod: cámara de cuerda y barra puente con skins.'''
+description = '''Addon de ropemod: cámara de cuerda, cola de la región y puente con skins.'''
 
 [[dependencies.ropeextra]]
 modId = "forge"
