@@ -1,21 +1,30 @@
-modLoader="javafml"
-loaderVersion="[47,)"
-license="MIT"
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "All Rights Reserved"
+
 [[mods]]
-modId="nieblafog"
-version="1.0.0"
-displayName="Niebla Fog"
-displayTest="IGNORE_ALL_VERSION"
-description="Bruma azul grisacea ligera."
-[[dependencies.nieblafog]]
-modId="forge"
-mandatory=true
-versionRange="[47,)"
-ordering="NONE"
-side="CLIENT"
-[[dependencies.nieblafog]]
-modId="minecraft"
-mandatory=true
-versionRange="[1.20.1,1.21)"
-ordering="NONE"
-side="CLIENT"
+modId = "ropeextra"
+version = "1.0"
+displayName = "RopeExtra"
+description = '''Addon de ropemod: cámara de cuerda y barra puente con skins.'''
+
+[[dependencies.ropeextra]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ropeextra]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ropeextra]]
+modId = "ropemod"
+mandatory = true
+versionRange = "[1.1,)"
+ordering = "AFTER"
+side = "BOTH"
